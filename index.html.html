@@ -6,23 +6,6 @@
   <title>Reservas de Canchas</title>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@400;600&display=swap" rel="stylesheet">
 
-  <!-- ============================================================
-       INSTRUCCIONES PARA ACTIVAR LA BASE DE DATOS EN LA NUBE
-  ================================================================
-
-  1. Ve a https://console.firebase.google.com
-  2. Crea un proyecto nuevo (gratis), ejemplo: "mis-canchas"
-  3. En el menú izquierdo: "Realtime Database" → "Crear base de datos"
-     - Elige modo de prueba (permite lectura/escritura por 30 días)
-     - Luego puedes cambiar las reglas a permanentes
-  4. Ve a "Configuración del proyecto" (ícono ⚙️) → "Tus apps" → "</>" (web)
-  5. Registra la app y copia los valores del objeto firebaseConfig
-  6. Pega esos valores en la sección CONFIGURACIÓN DE FIREBASE más abajo
-  7. Sube este archivo a Netlify Drop (netlify.com/drop) arrastrando el archivo
-  8. ¡Comparte el enlace con todos!
-
-  ================================================================ -->
-
   <style>
     :root {
       --bg: #0b0e18;
@@ -384,15 +367,15 @@
   import { getDatabase, ref, set, get } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js";
 
   // ⬇⬇ PEGA TU CONFIGURACIÓN DE FIREBASE AQUÍ ⬇⬇
-  const firebaseConfig = {
-    apiKey: "TU_API_KEY",
-    authDomain: "TU_PROYECTO.firebaseapp.com",
-    databaseURL: "https://TU_PROYECTO-default-rtdb.firebaseio.com",
-    projectId: "TU_PROYECTO",
-    storageBucket: "TU_PROYECTO.appspot.com",
-    messagingSenderId: "TU_SENDER_ID",
-    appId: "TU_APP_ID"
-  };
+const firebaseConfig = {
+    apiKey: "AIzaSyD3xKp8mN2...",
+    authDomain: "mis-canchas-12345.firebaseapp.com",
+    databaseURL: "https://mis-canchas-12345-default-rtdb.firebaseio.com",
+    projectId: "mis-canchas-12345",
+    storageBucket: "mis-canchas-12345.appspot.com",
+    messagingSenderId: "847362910",
+    appId: "1:847362910:web:abc123def456"
+};
   // ⬆⬆ FIN DE CONFIGURACIÓN ⬆⬆
 
   const IS_CONFIGURED = !firebaseConfig.apiKey.includes("TU_");
